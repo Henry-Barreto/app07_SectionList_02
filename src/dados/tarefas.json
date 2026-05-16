@@ -1,0 +1,17 @@
+[
+  {
+    "id": "1",
+    "tarefa": "Estudar React Native",
+    "data": "10/05/2026"
+  },
+  {
+    "id": "2",
+    "tarefa": "Fazer exercício 1",
+    "data": "10/05/2026"
+  },
+  {
+    "id": "3",
+    "tarefa": "Revisar SectionList",
+    "data": "11/05/2026"
+  }
+]
